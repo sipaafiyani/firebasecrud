@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "320182001409",
+    "firebase_url": "https://fir-realtimeexample-753cf-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "fir-realtimeexample-753cf",
+    "storage_bucket": "fir-realtimeexample-753cf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:320182001409:android:db7b3a6616eaf6bec0c500",
+        "android_client_info": {
+          "package_name": "com.galfin.firebaserealtimeexample"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzbvOgk5nu5nQT6Z9h0BO622Oov4jxKCg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
